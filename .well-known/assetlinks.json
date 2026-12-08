@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.poc.bcsgrab",
+    "sha256_cert_fingerprints": ["15:00:CF:40:B9:3E:38:B9:E3:F1:87:6C:B9:78:D6:97:50:19:6B:2F:F1:C1:AC:7D:9F:1E:3B:44:36:BA:AC:6B"]
+  }
+}]
